@@ -8,6 +8,8 @@
 
 5. If you have motion sensors, you can auto create Group Triggers for those sensors.  The advantage of using Groups rather than the individual sensors for triggers is that multiple sensors in one room will all be counted in one Group.
 
+6. Click on the "Create" button.  This can take several minutes to complete, as downloading the XML data from the repeater isn't very fast.  Watch the Indigo log for the completion message.
+
 This process will not create duplicate devices.  You can use the auto create process to update your existing devices with button type and area (room) information, which makes the room popups in the dialog boxes more useful.
 
 
