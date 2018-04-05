@@ -6,5 +6,4 @@ This [Indigo](http://www.indigodomo.com/) plugin provides enhances capabilities 
 
 1. Download latest release [here](https://github.com/FlyingDiver/Indigo-radiora2/releases) or from the [Indigo Plugin Store](http://www.indigodomo.com/pluginstore/84/).
 2. Follow [standard plugin installation process](http://wiki.indigodomo.com/doku.php?id=indigo_7_documentation:getting_started#installing_plugins_configuring_plugin_settings_permanently_removing_plugins).
-3. Create devices for each of your Lutron devices.  Using the menu command to automatically create devices is the easiest way to do it.
-
+3. Create devices for each of your Lutron devices.  Using the menu command to automatically create devices is the easiest way to do it.  See [[Automatic Device Creation for RadioRa 2 Systems]] or [[Automatic Device Creation for Caséta Systems]].
