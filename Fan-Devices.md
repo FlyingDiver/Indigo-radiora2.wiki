@@ -4,7 +4,8 @@ Lutron Fan Controller devices have five possible speed settings (Off-0%, Low-25%
 
 2. There are plugin actions available to set the fan directly to the Lutron speeds.
 
-3. The Indigo "cycle" command cycles through ALL the fan speeds, 0%->25%->50%->75%->100%->0%.
+3. The Indigo "cycle" command cycles through ALL the fan speeds:
+ 0%->25%->50%->75%->100%->0%.
 
 4. The Indigo GUI will show "Medium" when the fan is set to either "Medium" or "Medium High".
 
