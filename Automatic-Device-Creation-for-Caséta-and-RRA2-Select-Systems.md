@@ -1,4 +1,4 @@
-1. You will need an Integration Report from your Smart Bridge for this process.  This is obtained using the mobile device application.  The report will be emailed to you by the application.
+1. You will need an Integration Report from your Caséta Smart Bridge or Radio Ra 2 Select Main Repeater (RR-SEL-REP2-BL) for this process.  This is obtained using the mobile device application.  The report will be emailed to you by the application.
 
 1. Select the "Create Devices from Caséta Smart Bridge Pro" menu option.
 
